@@ -7,14 +7,14 @@ export function createFooter() {
     navigation.className = "navigation";
 
     const tabs = [
-
         "Home",
         "Shop",
         "Auto",
         "Research",
         "Stats"
-
     ];
+
+    const buttons = [];
 
     tabs.forEach((name, index) => {
 
@@ -23,12 +23,12 @@ export function createFooter() {
         button.className = "navigation__button";
 
         if (index === 0) {
-
             button.classList.add("navigation__button--active");
-
         }
 
         button.textContent = name;
+
+        buttons.push(button);
 
         navigation.append(button);
 
@@ -36,6 +36,17 @@ export function createFooter() {
 
     footer.append(navigation);
 
-    return footer;
+    return {
+
+        element: footer,
+
+        elements: {
+
+            navigation,
+            buttons
+
+        }
+
+    };
 
 }

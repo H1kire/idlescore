@@ -1,0 +1,100 @@
+/* ==========================================================
+   SURFACES
+========================================================== */
+
+.header,
+.footer {
+
+    background: var(--color-surface);
+
+    border-color: var(--color-border);
+
+}
+
+.header {
+
+    border-bottom: 1px solid var(--color-border);
+
+}
+
+.footer {
+
+    border-top: 1px solid var(--color-border);
+
+}
+
+/* ==========================================================
+   TYPOGRAPHY
+========================================================== */
+
+.header__label {
+
+    font-size: .75rem;
+
+    font-weight: 600;
+
+    letter-spacing: .35rem;
+
+    color: var(--color-text-secondary);
+
+    text-transform: uppercase;
+
+}
+
+.header__score {
+
+    margin-top: .65rem;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+
+    font-weight: 700;
+
+    color: var(--color-text);
+
+}
+
+.header__income {
+
+    margin-top: .35rem;
+
+    color: var(--color-primary);
+
+    font-size: .95rem;
+
+    font-weight: 600;
+
+}
+
+/* ==========================================================
+   NAVIGATION
+========================================================== */
+
+.navigation__button {
+
+    height: 4rem;
+
+    color: var(--color-text-secondary);
+
+    transition:
+            color var(--transition-fast),
+            background var(--transition-fast);
+
+}
+
+.navigation__button:hover {
+
+    color: var(--color-primary-hover);
+
+    background: rgba(168,85,247,.08);
+
+}
+
+.navigation__button--active {
+
+    color: var(--color-primary-light);
+
+    box-shadow: inset 0 -.15rem 0 var(--color-primary);
+
+}

@@ -18,12 +18,21 @@ export function createHeader() {
     income.className = "header__income";
     income.textContent = "+0 / sec";
 
-    container.append(label);
-    container.append(score);
-    container.append(income);
+    container.append(label, score, income);
 
     header.append(container);
 
-    return header;
+    return {
+
+        element: header,
+
+        elements: {
+
+            score,
+            income
+
+        }
+
+    };
 
 }
